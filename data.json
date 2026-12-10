@@ -1,18 +1,18 @@
 {
-  "updated": 1796882232739,
+  "updated": 1796941403057,
   "count": 4,
   "resolved": 4,
-  "totalVisits": 47260851,
-  "totalPlaying": 938,
-  "peakToday": 938,
+  "totalVisits": 47334308,
+  "totalPlaying": 1045,
+  "peakToday": 1045,
   "peakDate": "2026-12-10",
   "games": [
     {
       "name": "[ADVENT ❄️] Own a Grocery Store 🛒",
       "placeId": "117985153726741",
       "universeId": "10553704684",
-      "visits": 19581853,
-      "playing": 919,
+      "visits": 19652077,
+      "playing": 1016,
       "thumb": "https://tr.rbxcdn.com/180DAY-b2738d9bf26be3cb641957b9bcd6036a/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/117985153726741"
     },
@@ -20,7 +20,7 @@
       "name": "NPC Battle Arena 🤖",
       "placeId": "70687173496438",
       "universeId": "10542745581",
-      "visits": 917433,
+      "visits": 918955,
       "playing": 16,
       "thumb": "https://tr.rbxcdn.com/180DAY-4a3af26eef65e47546207ce806be7249/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/70687173496438"
@@ -29,8 +29,8 @@
       "name": "Where Am I? 🗺️ [Alpha]",
       "placeId": "123243055683524",
       "universeId": "6938969105",
-      "visits": 17507863,
-      "playing": 3,
+      "visits": 17509406,
+      "playing": 13,
       "thumb": "https://tr.rbxcdn.com/180DAY-0c9ae9fdb0694194e8f9b140fe4d4613/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/123243055683524"
     },
@@ -38,7 +38,7 @@
       "name": "[UPD 🎁 ] Build A Buddy",
       "placeId": "18808541784",
       "universeId": "6372942215",
-      "visits": 9253702,
+      "visits": 9253870,
       "playing": 0,
       "thumb": "https://tr.rbxcdn.com/180DAY-377fbd85e2b9ca3d41be372bf5918925/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/18808541784"
@@ -74,7 +74,7 @@
       "name": "Being_Built",
       "role": "Founder & Studio Lead",
       "blurb": "Maintains Aventix Studios and the core behind it.",
-      "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-058C60C19596C95F869F3DBA4B49661B-Png/420/420/AvatarHeadshot/Png/noFilter",
+      "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C7AE7C7E7896164BE2B4F4C6DD57ADD7-Png/420/420/AvatarHeadshot/Png/noFilter",
       "profile": "https://www.roblox.com/users/3382361537/profile"
     }
   ]
