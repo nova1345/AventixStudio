@@ -1,44 +1,44 @@
 {
-  "updated": 1797257674525,
+  "updated": 1797334350843,
   "count": 4,
   "resolved": 4,
-  "totalVisits": 47667602,
-  "totalPlaying": 596,
-  "peakToday": 606,
-  "peakDate": "2026-12-14",
+  "totalVisits": 47716047,
+  "totalPlaying": 459,
+  "peakToday": 459,
+  "peakDate": "2026-12-15",
   "games": [
     {
       "name": "[ADVENT ❄️] Own a Grocery Store 🛒",
       "placeId": "117985153726741",
       "universeId": "10553704684",
-      "visits": 19965437,
-      "playing": 578,
+      "visits": 20010367,
+      "playing": 432,
       "thumb": "https://tr.rbxcdn.com/180DAY-b2738d9bf26be3cb641957b9bcd6036a/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/117985153726741"
-    },
-    {
-      "name": "Where Am I? 🗺️ [Alpha]",
-      "placeId": "123243055683524",
-      "universeId": "6938969105",
-      "visits": 17517636,
-      "playing": 10,
-      "thumb": "https://tr.rbxcdn.com/180DAY-0c9ae9fdb0694194e8f9b140fe4d4613/768/432/Image/Png/noFilter",
-      "url": "https://www.roblox.com/games/123243055683524"
     },
     {
       "name": "NPC Battle Arena 🤖",
       "placeId": "70687173496438",
       "universeId": "10542745581",
-      "visits": 929289,
-      "playing": 8,
+      "visits": 930946,
+      "playing": 17,
       "thumb": "https://tr.rbxcdn.com/180DAY-4a3af26eef65e47546207ce806be7249/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/70687173496438"
+    },
+    {
+      "name": "Where Am I? 🗺️ [Alpha]",
+      "placeId": "123243055683524",
+      "universeId": "6938969105",
+      "visits": 17519303,
+      "playing": 10,
+      "thumb": "https://tr.rbxcdn.com/180DAY-0c9ae9fdb0694194e8f9b140fe4d4613/768/432/Image/Png/noFilter",
+      "url": "https://www.roblox.com/games/123243055683524"
     },
     {
       "name": "[UPD 🎁 ] Build A Buddy",
       "placeId": "18808541784",
       "universeId": "6372942215",
-      "visits": 9255240,
+      "visits": 9255431,
       "playing": 0,
       "thumb": "https://tr.rbxcdn.com/180DAY-377fbd85e2b9ca3d41be372bf5918925/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/18808541784"
@@ -50,7 +50,7 @@
       "name": "BuiltOnProfit",
       "role": "Founder & Studio Lead",
       "blurb": "Maintains Aventix Studios and the core behind it.",
-      "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6209F00817D1424EAE134582594724D7-Png/420/420/AvatarHeadshot/Png/noFilter",
+      "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7E683F817CEAF620D364863B62B0C824-Png/420/420/AvatarHeadshot/Png/noFilter",
       "profile": "https://www.roblox.com/users/11945072554/profile"
     },
     {
@@ -58,7 +58,7 @@
       "name": "Syveric",
       "role": "Founder & Studio Lead",
       "blurb": "Maintains Aventix Studios and the core behind it.",
-      "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D5A689F27FCEE440FCA47C92297F5B66-Png/420/420/AvatarHeadshot/Png/noFilter",
+      "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-90B46451BC32FCD54877E381DA58799C-Png/420/420/AvatarHeadshot/Png/noFilter",
       "profile": "https://viken.games/"
     },
     {
