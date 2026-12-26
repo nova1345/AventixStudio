@@ -1,9 +1,9 @@
 {
-  "updated": 1798313814201,
+  "updated": 1798326195574,
   "count": 4,
   "resolved": 4,
-  "totalVisits": 48151293,
-  "totalPlaying": 305,
+  "totalVisits": 48156119,
+  "totalPlaying": 252,
   "peakToday": 305,
   "peakDate": "2026-12-26",
   "games": [
@@ -11,34 +11,34 @@
       "name": "[PASS 🎫] Own a Grocery Store 🛒",
       "placeId": "117985153726741",
       "universeId": "10553704684",
-      "visits": 20396184,
-      "playing": 274,
+      "visits": 20400167,
+      "playing": 232,
       "thumb": "https://tr.rbxcdn.com/180DAY-b2738d9bf26be3cb641957b9bcd6036a/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/117985153726741"
-    },
-    {
-      "name": "NPC Battle Arena 🤖",
-      "placeId": "70687173496438",
-      "universeId": "10542745581",
-      "visits": 951130,
-      "playing": 17,
-      "thumb": "https://tr.rbxcdn.com/180DAY-4a3af26eef65e47546207ce806be7249/768/432/Image/Png/noFilter",
-      "url": "https://www.roblox.com/games/70687173496438"
     },
     {
       "name": "Where Am I? 🗺️ [Alpha]",
       "placeId": "123243055683524",
       "universeId": "6938969105",
-      "visits": 17544400,
-      "playing": 14,
+      "visits": 17544911,
+      "playing": 12,
       "thumb": "https://tr.rbxcdn.com/180DAY-0c9ae9fdb0694194e8f9b140fe4d4613/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/123243055683524"
+    },
+    {
+      "name": "NPC Battle Arena 🤖",
+      "placeId": "70687173496438",
+      "universeId": "10542745581",
+      "visits": 951393,
+      "playing": 8,
+      "thumb": "https://tr.rbxcdn.com/180DAY-4a3af26eef65e47546207ce806be7249/768/432/Image/Png/noFilter",
+      "url": "https://www.roblox.com/games/70687173496438"
     },
     {
       "name": "[UPD 🎁 ] Build A Buddy",
       "placeId": "18808541784",
       "universeId": "6372942215",
-      "visits": 9259579,
+      "visits": 9259648,
       "playing": 0,
       "thumb": "https://tr.rbxcdn.com/180DAY-377fbd85e2b9ca3d41be372bf5918925/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/18808541784"
