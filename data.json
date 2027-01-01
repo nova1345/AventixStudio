@@ -1,18 +1,18 @@
 {
-  "updated": 1798796968001,
+  "updated": 1798826369757,
   "count": 4,
   "resolved": 4,
-  "totalVisits": 48300124,
-  "totalPlaying": 135,
-  "peakToday": 140,
+  "totalVisits": 48310747,
+  "totalPlaying": 283,
+  "peakToday": 283,
   "peakDate": "2027-01-01",
   "games": [
     {
       "name": "[PASS 🎫] Own a Grocery Store 🛒",
       "placeId": "117985153726741",
       "universeId": "10553704684",
-      "visits": 20517850,
-      "playing": 108,
+      "visits": 20525802,
+      "playing": 239,
       "thumb": "https://tr.rbxcdn.com/180DAY-b2738d9bf26be3cb641957b9bcd6036a/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/117985153726741"
     },
@@ -20,28 +20,28 @@
       "name": "Where Am I? 🗺️ [Alpha]",
       "placeId": "123243055683524",
       "universeId": "6938969105",
-      "visits": 17559514,
-      "playing": 14,
+      "visits": 17561463,
+      "playing": 36,
       "thumb": "https://tr.rbxcdn.com/180DAY-0c9ae9fdb0694194e8f9b140fe4d4613/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/123243055683524"
-    },
-    {
-      "name": "NPC Battle Arena 🤖",
-      "placeId": "70687173496438",
-      "universeId": "10542745581",
-      "visits": 960368,
-      "playing": 13,
-      "thumb": "https://tr.rbxcdn.com/180DAY-4a3af26eef65e47546207ce806be7249/768/432/Image/Png/noFilter",
-      "url": "https://www.roblox.com/games/70687173496438"
     },
     {
       "name": "[UPD 🎁 ] Build A Buddy",
       "placeId": "18808541784",
       "universeId": "6372942215",
-      "visits": 9262392,
-      "playing": 0,
+      "visits": 9262543,
+      "playing": 6,
       "thumb": "https://tr.rbxcdn.com/180DAY-377fbd85e2b9ca3d41be372bf5918925/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/18808541784"
+    },
+    {
+      "name": "NPC Battle Arena 🤖",
+      "placeId": "70687173496438",
+      "universeId": "10542745581",
+      "visits": 960939,
+      "playing": 2,
+      "thumb": "https://tr.rbxcdn.com/180DAY-4a3af26eef65e47546207ce806be7249/768/432/Image/Png/noFilter",
+      "url": "https://www.roblox.com/games/70687173496438"
     }
   ],
   "team": [
