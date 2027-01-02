@@ -1,9 +1,9 @@
 {
-  "updated": 1798861162970,
+  "updated": 1798887161306,
   "count": 4,
   "resolved": 4,
-  "totalVisits": 48323918,
-  "totalPlaying": 224,
+  "totalVisits": 48331395,
+  "totalPlaying": 177,
   "peakToday": 224,
   "peakDate": "2027-01-02",
   "games": [
@@ -11,8 +11,8 @@
       "name": "[PASS 🎫] Own a Grocery Store 🛒",
       "placeId": "117985153726741",
       "universeId": "10553704684",
-      "visits": 20535278,
-      "playing": 190,
+      "visits": 20541138,
+      "playing": 169,
       "thumb": "https://tr.rbxcdn.com/180DAY-b2738d9bf26be3cb641957b9bcd6036a/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/117985153726741"
     },
@@ -20,8 +20,8 @@
       "name": "Where Am I? 🗺️ [Alpha]",
       "placeId": "123243055683524",
       "universeId": "6938969105",
-      "visits": 17564424,
-      "playing": 27,
+      "visits": 17565653,
+      "playing": 7,
       "thumb": "https://tr.rbxcdn.com/180DAY-0c9ae9fdb0694194e8f9b140fe4d4613/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/123243055683524"
     },
@@ -29,8 +29,8 @@
       "name": "NPC Battle Arena 🤖",
       "placeId": "70687173496438",
       "universeId": "10542745581",
-      "visits": 961444,
-      "playing": 4,
+      "visits": 961729,
+      "playing": 1,
       "thumb": "https://tr.rbxcdn.com/180DAY-4a3af26eef65e47546207ce806be7249/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/70687173496438"
     },
@@ -38,8 +38,8 @@
       "name": "[UPD 🎁 ] Build A Buddy",
       "placeId": "18808541784",
       "universeId": "6372942215",
-      "visits": 9262772,
-      "playing": 3,
+      "visits": 9262875,
+      "playing": 0,
       "thumb": "https://tr.rbxcdn.com/180DAY-377fbd85e2b9ca3d41be372bf5918925/768/432/Image/Png/noFilter",
       "url": "https://www.roblox.com/games/18808541784"
     }
